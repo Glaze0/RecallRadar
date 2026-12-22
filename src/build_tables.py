@@ -1,4 +1,5 @@
 """Raw text files -> typed Parquet tables."""
+import codecs
 from itertools import islice
 from pathlib import Path
 import duckdb
@@ -31,11 +32,51 @@ def check_width(path, names, allow_extra=False):
     return names
 
 
+def read_old_bytes(error):
+    """For bytes that are not valid UTF-8, use Windows-1252, as older US files do."""
+    chars = []
+    for b in error.object[error.start:error.end]:
+        try:
+            chars.append(bytes([b]).decode("cp1252"))
+        except UnicodeDecodeError:          # 5 bytes have no Windows-1252 meaning
+            chars.append(bytes([b]).decode("latin-1"))
+    return "".join(chars), error.end
+
+
+codecs.register_error("old_bytes", read_old_bytes)
+
+
+def to_utf8(src, folder):
+    """Copy a raw file as clean UTF-8, so that DuckDB can read it.
+
+    The raw files mix text encodings, sometimes inside one line. Every character
+    that is valid UTF-8 is kept; any other byte is read as Windows-1252.
+    """
+    folder.mkdir(parents=True, exist_ok=True)
+    dst = folder / src.name
+    utf8_lines = mixed_lines = 0
+    with open(src, "rb") as fin, open(dst, "wb") as fout:
+        for line in fin:
+            if line.isascii():
+                fout.write(line)
+                continue
+            try:
+                line.decode("utf-8")
+                utf8_lines += 1
+                fout.write(line)
+            except UnicodeDecodeError:
+                mixed_lines += 1
+                fout.write(line.decode("utf-8", errors="old_bytes").encode("utf-8"))
+    print(f"{src.name}: {utf8_lines:,} lines with UTF-8 symbols, "
+          f"{mixed_lines:,} lines with older Windows symbols")
+    return dst
+
+
 def scan(paths, names):
     cols = ", ".join(f"'{n}': 'VARCHAR'" for n in names)
     files = ", ".join(f"'{p.as_posix()}'" for p in paths)
     return (f"read_csv([{files}], delim='\t', header=false, quote='', escape='', "
-            f"encoding='latin-1', null_padding=true, columns={{{cols}}})")
+            f"encoding='utf-8', null_padding=true, columns={{{cols}}})")
 
 
 def main():
@@ -45,6 +86,10 @@ def main():
     recalls = sorted(RAW.glob("FLAT_RCL*.txt"))
     for p in complaints: check_width(p, CMPL)
     rcl = check_width(recalls[0], RCL, allow_extra=True)
+
+    utf8 = OUT / "utf8"     # converted copies; data/clean is never committed
+    complaints = [to_utf8(p, utf8) for p in complaints]
+    recalls = [to_utf8(p, utf8) for p in recalls]
 
     con = duckdb.connect()
     day = lambda c: f"try_strptime({c}, '%Y%m%d')::DATE"
