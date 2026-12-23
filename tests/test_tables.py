@@ -3,7 +3,7 @@ import pandera.pandas as pa
 import pytest
 from src.schema import complaints_schema
 
-COLS = "odino, make, model_year, received_on, known_on, miles"
+COLS = "odino, make, model_year, received_on, known_on, miles, injured"
 
 
 @pytest.fixture(scope="module")
