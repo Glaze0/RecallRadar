@@ -41,3 +41,13 @@ this does not show which car is worst. Popular cars get more complaints because 
 
 - Complaints doubled in **April of 2023**, **725** days before the recall.
 - taking only 20 of the complaint of the car before the recall initiated on 2025-04-24, and found **18 of 20** clearly describe this engine failing .
+
+## Day: 5 Standardizing the complaint column
+
+Some Component that were hard to sort:
+
+- I put BACK OVER PREVENTION in VISIBILITY because the stories are about rear cameras.
+- I put CHILD SEAT in SEATS because the stories were about seats.
+- I put TRAILER HATCHES in EQUIPMENT because these are a part of a car.
+- I put ELECTRONICS STABILITY CONTROL (ESC) in BRAKES because the stories were about vehicle's braking.
+- I put I SUSPECT THE CAR SEAT IS COUNTERFEIT in SEATS because the stories were about the seats.
