@@ -5,9 +5,9 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 MAKE = "HONDA"                 # exactly as in the recalls table
-MODEL = "MODEL 4"
+MODEL = "CIVIC"
 YEARS = (2016, 2019)           # first and last model year
-COMPONENT = "AIR BAGS"         # how the component name starts
+COMPONENT = "STEERING"         # how the component name starts
 RECALL_DATE = "2024-10-15"
 FILE_NAME = "my_recall.png"
 

@@ -36,3 +36,8 @@ Counting rows instead of incidents would overstate complaints by _40.4%_.
 - **Question 5. For each make, which model has the most complaints?**
 the car that has most percentage of complaints to make is Make: _Fiat_, Model:_500_.
 this does not show which car is worst. Popular cars get more complaints because more people own them.
+
+## Day: 4 Complaint before Recall
+
+- Complaints doubled in **April of 2023**, **725** days before the recall.
+- taking only 20 of the complaint of the car before the recall initiated on 2025-04-24, and found **18 of 20** clearly describe this engine failing .
