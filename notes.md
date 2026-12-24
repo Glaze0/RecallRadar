@@ -51,3 +51,36 @@ Some Component that were hard to sort:
 - I put TRAILER HATCHES in EQUIPMENT because these are a part of a car.
 - I put ELECTRONICS STABILITY CONTROL (ESC) in BRAKES because the stories were about vehicle's braking.
 - I put I SUSPECT THE CAR SEAT IS COUNTERFEIT in SEATS because the stories were about the seats.
+
+## Day: 6 Main Query
+
+Signals and base rate
+| signal_rows | base_rate_pct | recalled_pairs |
+|      248048 |          2.13 |           1352 |
+
+Coverage ceiling
+| recalled_pairs | visible_pairs | ceiling_pct |
+|          54122 |          1351 |         2.5 |
+
+Recalled models never seen in complaints
+|         make |             model | recalls |
+|        ALTEC |     AERIAL DEVICE |      90 |
+|        ALTEC |    DIGGER DERRICK |      56 |
+|      PREVOST |             X3-45 |      51 |
+|        E-ONE |        CYCLONE II |      44 |
+|       PIERCE |          ENFORCER |      42 |
+|    PETERBILT |               367 |      41 |
+|        VOLVO |               VHD |      38 |
+| SPARTAN FIRE |         METROSTAR |      37 |
+|     NOVA BUS |         LFS ARTIC |      37 |
+|        E-ONE |           TYPHOON |      35 |
+| SPARTAN FIRE |         GLADIATOR |      35 |
+|   MICRO BIRD |    G5 TRANSIT BUS |      33 |
+|    VOLVO BUS |              9700 |      32 |
+|          MCI |             D4505 |      31 |
+|    BLUE BIRD |VISION TRANSIT BUS |      30 |
+|      AUTOCAR |            LEGEND |      29 |
+|   MICRO BIRD |  MB II SCHOOL BUS |      29 |
+|          MCI |             D4500 |      28 |
+|       IC BUS |                RE |      27 |
+|INTERNATIONAL |                HX |      27 |
