@@ -84,3 +84,32 @@ Recalled models never seen in complaints
 |          MCI |             D4500 |      28 |
 |       IC BUS |                RE |      27 |
 |INTERNATIONAL |                HX |      27 |
+
+## Day: 7 Decide, Write it up, and publish
+
+Rows in each group:
+component             n_recalls  Decision
+
+EQUIPMENT                 2861      Go
+ELECTRICAL                2052      Go
+BRAKES                    1202      Go
+STRUCTURE                 1006      Go
+AIR BAGS                   861      Go
+POWER TRAIN                790      Go
+FUEL SYSTEM                774      Go
+ENGINE                     736      Go
+STEERING                   727      Go
+SUSPENSION                 719      Go
+EXTERIOR LIGHTING          704      Go
+VISIBILITY                 675      Go
+SEATS                      505      Go
+SEAT BELTS                 481      Go
+TIRES                      332      Go
+LATCHES                    245  Go Carefully
+PARKING BRAKE              181  Go Carefully
+WHEELS                     175  Go Carefully
+SPEED CONTROL              109  Go Carefully
+DRIVER ASSISTANCE           95  Widen First
+HYBRID AND EV               58  Widen First
+COMMUNICATION               11  Widen First
+INTERIOR                    11  Widen First
