@@ -113,3 +113,11 @@ DRIVER ASSISTANCE           95  Widen First
 HYBRID AND EV               58  Widen First
 COMMUNICATION               11  Widen First
 INTERIOR                    11  Widen First
+
+## Date: 8 Setup the Week
+
+The Dates gives in the raw data:
+
+- ODATE       Date when Manufacturer Notified the Owners
+- RCDATE      Date When Part 573 Defect/Noncompliance Report was Received
+- DATEA       Date when the Record was Created
