@@ -1,2 +1,4 @@
 when,change,recall_match_pct,signal_rows,base_rate_pct,recalled_pairs,ceiling_pct,p20_count_pct,p20_ratio_pct
 2026-12-25 15:13,week 1 state,78.7,167130,1.97,848,2.9,3.8,0.0
+2026-12-25 20:15,matched recall model names,79.3,167130,1.97,848,2.9,3.8,0.0
+2026-12-25 21:03,matched recall model names,79.2,167130,1.97,848,2.9,3.8,0.0
