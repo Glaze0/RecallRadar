@@ -121,3 +121,23 @@ The Dates gives in the raw data:
 - ODATE       Date when Manufacturer Notified the Owners
 - RCDATE      Date When Part 573 Defect/Noncompliance Report was Received
 - DATEA       Date when the Record was Created
+
+## Date: 11 Audit the recall records
+
+- Question 1. How many recalls were there each year?
+ NHTSA reported 891 recalls covering 29.3 million vehicles in 2025. while in 2024 there were 950 recalls covering 29.3 million vehicles.
+
+- Question 2. How many rows does one campaign have?
+ a 21V058000 campaign had around 18662 rows covering 97 models that started in the year of 2016 to 2021.
+
+- Question 3. Who started each recall?
+According to the NHRSA report around 90.1% of the recall were initiated by MFR, 9.0% by ODI and 0.8% by OVSC
+
+- Question 4. Do the dates make sense?
+Yes there is a clear date difference between the complaints and the recall dates given in the NHTSA report.
+
+- Question 5. How many campaigns name more than one part?
+There are around 1496 campaigns that have more the one component.
+
+- Question 6. Do small recalls ever get complaints first?
+the recall size of under 1000 have 14369 recall pairs and only 0.3% of the recall had complaints before.
