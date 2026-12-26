@@ -2,3 +2,6 @@ when,change,recall_match_pct,signal_rows,base_rate_pct,recalled_pairs,ceiling_pc
 2026-12-25 15:13,week 1 state,78.7,167130,1.97,848,2.9,3.8,0.0
 2026-12-25 20:15,matched recall model names,79.3,167130,1.97,848,2.9,3.8,0.0
 2026-12-25 21:03,matched recall model names,79.2,167130,1.97,848,2.9,3.8,0.0
+2026-12-26 15:42,merged POWER TRAIN into ENGINE,79.3,154793,2.11,838,3.0,5.0,0.0
+2026-12-26 15:55,merged POWER TRAIN into ENGINE,79.3,167454,1.91,830,2.8,3.8,0.0
+2026-12-26 15:57,merged POWER TRAIN into ENGINE,79.3,154793,2.11,838,3.0,5.0,0.0
