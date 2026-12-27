@@ -14,3 +14,5 @@ Decision made from Auditing the recall records:
 1. Reporting: there are 13730 campaigns reported.
 2. Small recalls: there are around 14369 recall pairs that are under the size of 1000.
 3. Multi-part campaigns: There are around 1496 campaigns that have more the one component.
+
+Features use the date a complaint became public, not the failure date.
