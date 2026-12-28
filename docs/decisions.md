@@ -16,3 +16,5 @@ Decision made from Auditing the recall records:
 3. Multi-part campaigns: There are around 1496 campaigns that have more the one component.
 
 Features use the date a complaint became public, not the failure date.
+
+Score to beat: `n_90d` at **6.3% Precision@20** in the validation year. While random: 2.8%.
