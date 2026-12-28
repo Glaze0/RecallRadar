@@ -5,5 +5,7 @@ when,change,recall_match_pct,signal_rows,base_rate_pct,recalled_pairs,ceiling_pc
 2026-12-26 15:42,merged POWER TRAIN into ENGINE,79.3,154793,2.11,838,3.0,5.0,0.0
 2026-12-26 15:55,merged POWER TRAIN into ENGINE,79.3,167454,1.91,830,2.8,3.8,0.0
 2026-12-26 15:57,merged POWER TRAIN into ENGINE,79.3,154793,2.11,838,3.0,5.0,0.0
-2026-12-27 22:40,LEAK DEMO: counted by failure date,79.3,154793,2.11,838,3.0,5.0,0.0
+2026-12-27 22:40,LEAK DEMO: counted by failure date,79.3,154793,2.11,838,4.0,7.0,0.0
 2026-12-27 22:51,leak removed,79.3,154793,2.11,838,3.0,5.0,0.0
+2026-12-28 16:44,rebuild,79.3,154793,2.11,838,3.0,5.0,0.0
+2026-12-28 18:14,week 2 final,79.3,154793,2.11,838,3.0,5.0,0.0

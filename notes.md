@@ -32,7 +32,7 @@ _VISIBILITY/WIPER_ grew fastest, from 378 to 530 complaints in 90 days.
 - **Question 3. How many incidents appear under more than one component?**
 Counting rows instead of incidents would overstate complaints by _40.4%_.
 - **# Question 4. How late do complaints appear in the public file?**
-“Half of complaints appear _on the same day they are received_, but the slowest 1% take [C] days or more.”
+“Half of complaints appear _on the same day they are received_, but the slowest 1% take 99 days or more.”
 - **Question 5. For each make, which model has the most complaints?**
 the car that has most percentage of complaints to make is Make: _Fiat_, Model:_500_.
 this does not show which car is worst. Popular cars get more complaints because more people own them.
