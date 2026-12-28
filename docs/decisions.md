@@ -17,4 +17,4 @@ Decision made from Auditing the recall records:
 
 Features use the date a complaint became public, not the failure date.
 
-Score to beat: `n_90d` at **6.3% Precision@20** in the validation year. While random: 2.8%.
+Score to beat: `n_90d` at **5.4% Precision@20** in the validation year. While random: 2%.

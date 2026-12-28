@@ -2,7 +2,7 @@
 import duckdb
 import pandas as pd
 
-HORIZON_DAYS = 365   # how far ahead the label looks. Use 365 if you widened it on Day 7
+HORIZON_DAYS = 180   # how far ahead the label looks. Use 365 if you widened it on Day 7
 
 # Time periods from the plan. Each gap is at least as long as the label window,
 # so labels from one period can't reach into the next. The test years are

@@ -9,3 +9,4 @@ when,change,recall_match_pct,signal_rows,base_rate_pct,recalled_pairs,ceiling_pc
 2026-12-27 22:51,leak removed,79.3,154793,2.11,838,3.0,5.0,0.0
 2026-12-28 16:44,rebuild,79.3,154793,2.11,838,3.0,5.0,0.0
 2026-12-28 18:14,week 2 final,79.3,154793,2.11,838,3.0,5.0,0.0
+2026-12-28 19:03,label window fixed at 180 days,79.4,163971,2.11,900,1.9,5.0,0.4

@@ -45,7 +45,7 @@ Before 2025 there were very few recalls were filed, but after 2025 it increased 
 
 ## Score to beat
 
-The best simple rule, n_90d, reached 6.3% Precision@20 in the validation year, against 2.8% for a random pick.
+The best simple rule, n_90d, reached 5.4% Precision@20 in the validation year, against 2% for a random pick.
 ![Precision@20 of simple rules](reports/simple_rules_p20.png)
 
 ## Limits

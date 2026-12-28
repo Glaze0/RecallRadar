@@ -37,3 +37,16 @@ def test_label_looks_only_one_horizon_ahead():
     limited = signals_on(day, recalls_until=last_day)
     assert everything[LABEL].sum() > 0, "No recalls follow this date, so the test proves nothing"
     pd.testing.assert_series_equal(everything[LABEL], limited[LABEL])
+
+
+
+
+def test_label_looks_the_whole_horizon_ahead():
+    """signals.sql and HORIZON_DAYS must agree. A shorter label window in the SQL fails here."""
+    day = "2021-12-31"
+    almost = (pd.Timestamp(day) + pd.Timedelta(days=HORIZON_DAYS - 90)).date().isoformat()
+    everything = signals_on(day)
+    cut_short = signals_on(day, recalls_until=almost)
+    assert everything[LABEL].sum() > cut_short[LABEL].sum(), (
+        f"Recalls in the last 90 days of the {HORIZON_DAYS}-day window change no label. "
+        "Check that the label interval in sql/signals.sql matches HORIZON_DAYS in src/evaluate.py")

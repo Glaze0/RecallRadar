@@ -144,4 +144,4 @@ the recall size of under 1000 have 14369 recall pairs and only 0.3% of the recal
 
 ## Day: 13 Base Model
 
-Score to beat: `n_90d` at **6.3% Precision@20** in the validation year. While Random: 2.8%.
+Score to beat: `n_90d` at **5.4% Precision@20** in the validation year. While Random: 2%.
