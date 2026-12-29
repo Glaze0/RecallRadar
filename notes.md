@@ -145,3 +145,18 @@ the recall size of under 1000 have 14369 recall pairs and only 0.3% of the recal
 ## Day: 13 Base Model
 
 Score to beat: `n_90d` at **5.4% Precision@20** in the validation year. While Random: 2%.
+
+## Day: 15 Findout why the ration scored zero
+
+| | All signals | Top 20 by count | Top 20 by ratio |
+| --- | --- | --- | --- |
+| Median `vehicle_total` | 24 | 115.5 | 14 |
+| % with every complaint on one part | 1.7 | 0.0 | 7.9 |
+| % recalled | 2.0 | 5.0 | 0.4 |
+
+### What fills each top 20 (validation period)
+
+- **Count picks large vehicles.** The median vehicle in its top 20 had 115.5 complaints, nearly 5 times the 24 for all signals. It caught recalls at 5.0%, 2.5 times the base rate.
+- **Ratio leans towards smaller vehicles.** The median was 14 complaints, below the 24 for all signals. Vehicles with every complaint on one part are 4 to 5 times more common in its top 20 (7.9% against 1.7%). But they are still fewer than 1 in 10, so they don't explain the result on their own.
+- **Ratio caught fewer recalls than a random pick:** 0.4%, against a 2.0% base rate. That's 1 hit in 240 picks. `progress.csv` shows 0.0% because the two break ties differently.
+- **Likely cause:** the ratio rewards a tiny expected count. That comes from a small vehicle, and probably also from a part that is rare across the market. The next cell checks this.

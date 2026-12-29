@@ -1,0 +1,55 @@
+name: Weekly ranking
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"      # every Monday at 02:17 UTC, which is 07:47 in India
+  workflow_dispatch:           # adds a "Run workflow" button, for testing
+
+permissions:
+  contents: write              # lets the job commit the new list
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Download this week's data
+        run: python src/download.py
+
+      - name: Build the tables
+        run: python src/build_tables.py
+
+      - name: Run the tests
+        run: python -m pytest -q
+
+      - name: Rank this week's signals
+        run: python -m src.rank_this_week
+
+      - name: Publish the new list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ledger
+          if git diff --cached --quiet; then
+            echo "No new list to publish."
+          else
+            git commit -m "Weekly list for $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Score every published list
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -m src.score_ledger | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"

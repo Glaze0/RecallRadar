@@ -3,3 +3,5 @@ data/clean/
 .venv/
 __pycache__/
 .pytest_cache/
+backtest/
+reports/scorecard_*.csv
