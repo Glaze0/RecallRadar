@@ -160,3 +160,10 @@ Score to beat: `n_90d` at **5.4% Precision@20** in the validation year. While Ra
 - **Ratio leans towards smaller vehicles.** The median was 14 complaints, below the 24 for all signals. Vehicles with every complaint on one part are 4 to 5 times more common in its top 20 (7.9% against 1.7%). But they are still fewer than 1 in 10, so they don't explain the result on their own.
 - **Ratio caught fewer recalls than a random pick:** 0.4%, against a 2.0% base rate. That's 1 hit in 240 picks. `progress.csv` shows 0.0% because the two break ties differently.
 - **Likely cause:** the ratio rewards a tiny expected count. That comes from a small vehicle, and probably also from a part that is rare across the market. The next cell checks this.
+
+## Day: 16 don’t trust small numbers
+
+| example | expected | raw_ratio | ratio_shrunk | excess_score | growth_score | excess_and_growth | flagged |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| popular pickup, brakes | 20.00 | 2.25 | 2.00 | 5.97 | 1.75 | 7.72 | True |
+| small trailer, wheels | 0.06 | 50.00 | 1.58 | 4.46 | 0.30 | 4.76 | True |
