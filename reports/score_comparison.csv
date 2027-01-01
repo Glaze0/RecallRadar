@@ -1,0 +1,7 @@
+score,meaning,p20_pct,median_vehicle_total,flagged_in_top20_pct,prior
+growth_score,complaints rising,7.9,51,76.7,50
+excess_and_growth,both added together,6.2,77,100.0,50
+excess_score,more complaints than expected,5.8,76,100.0,50
+n_180d,complaint count (week 2),5.0,115,97.9,50
+ratio_shrunk,shrunk reporting ratio,5.0,99,100.0,50
+reporting_ratio,raw reporting ratio (week 2),0.4,14,100.0,50

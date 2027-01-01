@@ -5,9 +5,9 @@ Every score here is "higher is more worrying", so they can all be ranked the sam
 import numpy as np
 from scipy import stats
 
-LIVE_SCORE = "excess_and_growth"   # the score the weekly list uses. Set it on Day 17
+LIVE_SCORE = "n_180d"   # the score the weekly list uses. Set it on Day 17
 TOP = 20                           # how many signals each weekly list holds
-PRIOR = 5   # pretend every vehicle part starts with this many complaints at the usual rate. Tuned on Day 17
+PRIOR = 50   # pretend every vehicle part starts with this many complaints at the usual rate. Tuned on Day 17
 
 
 def add_scores(signals, prior=PRIOR):

@@ -18,3 +18,8 @@ Decision made from Auditing the recall records:
 Features use the date a complaint became public, not the failure date.
 
 Score to beat: `n_90d` at **5.4% Precision@20** in the validation year. While random: 2%.
+
+Live baseline: n_180d, PRIOR 50. Precision@20 in the validation period: 5.0% for complaint count, against 7.9% for the best new score (growth_score) and 2.0% for a random pick. Chosen because no score beat the count by more than 3 points, the margin that 240 picks (12 months of 20) can reliably tell apart from luck, so I kept the simplest. growth_score came closest (+2.9 points) and goes into week 4 as a feature.
+
+- PRIOR 50 was chosen on the training months, but the shrunk ratio stayed between 2.2% and 3.6% there for every PRIOR tried. It ended up no better than the count in the validation period, at 5.0%.
+- Statistical surprise is not the same as a recall. Benjamini-Hochberg flagged about 448 signals a month, but only 2.1% of them were recalled, about the same as the 2.0% base rate. The flag shows unusual complaint volume, not recall risk, so the list stays a ranked top 20 rather than "everything flagged".
